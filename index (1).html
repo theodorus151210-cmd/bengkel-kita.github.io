@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Bengkel Sepeda Kita</title>
+<meta name="claude:search" content="Situs bengkel sepeda bergaya industrial kuning-hitam: daftar layanan per kategori dengan harga rupiah, galeri foto hasil servis, formulir booking yang dikirim lewat WhatsApp, ulasan pelanggan, jam buka dan lokasi Google Maps. Pemilik masuk dengan kode untuk mengelola stok suku cadang, layanan, galeri dan ulasan.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style id="main-css">
+:root{--ink:#12202b;--paper:#eef1f2;--card:#fff;--steel:#5b6b76;--line:#c9d1d5;--signal:#f2c200;--red:#c8372d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e8edf0;--paper:#0f1a22;--card:#17262f;--steel:#93a4af;--line:#2c3d48;--red:#ff6b5e;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#e8edf0;--paper:#0f1a22;--card:#17262f;--steel:#93a4af;--line:#2c3d48;--red:#ff6b5e;color-scheme:dark}
+html{scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 Barlow,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:20;background:#12202b}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0;font-weight:700}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:#12202b;color:#eef1f2;display:flex;align-items:center;gap:16px;padding:10px 20px;border-bottom:4px solid var(--signal)}
+.logo{font:700 22px "Barlow Condensed",sans-serif;color:var(--signal);text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+.links a{color:#eef1f2;text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:500;white-space:nowrap}
+.links a:hover{background:#243642}
+.own{background:var(--signal);color:#12202b;border:0;border-radius:6px;padding:8px 14px;font:600 15px Barlow,sans-serif;cursor:pointer;white-space:nowrap}
+.hero{position:relative;background:linear-gradient(135deg,#f7d21c,#f2c200 55%,#e3b400);color:#12202b;padding:56px 0 80px}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(135deg,#12202b 0 14px,#f2c200 14px 28px)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:24px;align-items:center}
+.hero h1{font-size:clamp(46px,9vw,96px)}
+.hero p{font-size:20px;max-width:36ch;margin:16px 0 24px}
+.brand{display:inline-block;background:#12202b;color:#f2c200;padding:6px 16px;border-radius:999px;font:700 20px "Barlow Condensed",sans-serif;margin-bottom:24px}
+.wheel{width:100%;max-width:320px;justify-self:center;filter:drop-shadow(0 10px 0 rgba(18,32,43,.18))}
+.btn{display:inline-block;background:#12202b;color:#fff;font:600 17px Barlow,sans-serif;padding:14px 24px;border-radius:10px;border:0;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.3)}
+.btn:active{transform:translateY(3px);box-shadow:none}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
+.hero .btn:focus-visible{outline-color:#12202b}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:60px 0}
+section.dark{background:#12202b;color:#eef1f2}
+h2{font-size:clamp(34px,6vw,52px);margin-bottom:8px}
+h2::after{content:"";display:block;width:64px;height:6px;background:var(--signal);border-radius:3px;margin-top:10px}
+.bar h2::after{display:none}
+.sub{color:var(--steel);margin:0 0 28px;max-width:56ch}
+.dark .sub{color:#93a4af}
+.kat{font-size:28px;color:var(--signal);margin:28px 0 12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.card{display:flex;gap:14px;align-items:center;background:#1a2d3a;border:1px solid #2c3d48;border-left:5px solid var(--signal);border-radius:10px;padding:16px}
+.card b{font:700 22px "Barlow Condensed",sans-serif;display:block;line-height:1.1}
+.card small{color:#93a4af;font-size:15px;display:block;line-height:1.35;margin-top:2px}
+.card>div{flex:1;min-width:0}
+.ico{font-size:30px;width:52px;height:52px;display:grid;place-items:center;background:#12202b;border-radius:10px;flex:none}
+.pr{font:700 24px "Barlow Condensed",sans-serif;color:var(--signal);white-space:nowrap}
+.note{margin-top:24px;padding:14px 18px;border:2px dashed #5b6b76;border-radius:10px;color:#cdd7dc}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.gal figure{margin:0;position:relative;overflow:hidden;border-radius:10px;border:2px solid var(--ink);background:var(--card);aspect-ratio:4/3}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:8px 12px;background:rgba(18,32,43,.85);color:#fff;font-size:15px}
+.kosong{padding:28px;text-align:center;color:var(--steel);border:2px dashed var(--line);border-radius:10px;grid-column:1/-1}
+form.bk{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:24px;box-shadow:8px 8px 0 var(--signal)}
+.fld{display:grid;gap:4px;margin-bottom:14px}.bk .fld{margin:0}.fld label{font-weight:600;font-size:15px}
+.full{grid-column:1/-1}
+input,select,textarea{font:inherit;padding:11px 12px;border:2px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);width:100%;min-width:0}
+input:focus,select:focus,textarea:focus{border-color:var(--ink)}
+.err,.msg{min-height:1.5em;color:var(--red);font-size:15px;margin:6px 0}
+.tes{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.tes blockquote{margin:0;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:20px}
+.tes .st{color:#d89b00;letter-spacing:2px;font-size:20px}
+.tes cite{display:block;margin-top:10px;font-style:normal;font-weight:600}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.info>div{background:var(--card);border-radius:14px;padding:22px;border-left:6px solid var(--signal)}
+.info h3{font-size:26px;margin-bottom:6px}.info p{margin:0 0 8px;color:var(--steel)}
+.maplink{color:var(--ink);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+footer{border-top:1px solid var(--line);padding:24px 0 88px;color:var(--steel);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.link{background:none;border:0;color:var(--steel);text-decoration:underline;cursor:pointer;font:inherit;padding:4px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#1faa59;color:#fff;font:600 17px Barlow,sans-serif;padding:13px 20px;border-radius:999px;text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,.3);z-index:9}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .5s,transform .5s}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{transition:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="app">
+<div id="publik" data-rs>
+<nav class="nav"><a class="logo" href="#top" id="logoNama">Bengkel</a><div class="links"><a href="#layanan-s">Layanan</a><a href="#galeri-s">Galeri</a><a href="#booking">Booking</a><a href="#ulasan">Ulasan</a><a href="#lokasi">Lokasi</a></div></nav>
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="brand" id="namaBengkel"></div>
+    <h1 id="judul"></h1>
+    <p id="tagline"></p>
+    <div class="btns"><a class="btn" href="#booking">Booking servis</a><a class="btn alt" id="wa1" href="#" target="_blank" rel="noopener">Chat WhatsApp</a></div>
+  </div>
+  <svg class="wheel" viewBox="0 0 200 200" role="img" aria-label="Roda sepeda"><g fill="none" stroke="#12202b" stroke-width="3"><circle cx="100" cy="100" r="92" stroke-width="10"/><circle cx="100" cy="100" r="10" fill="#12202b"/><path d="M100 10V190M10 100H190M36 36L164 164M164 36L36 164M62 14L138 186M14 62L186 138M138 14L62 186M186 62L14 138" stroke-width="1.5"/></g></svg>
+</div></header>
+
+<section class="dark" id="layanan-s"><div class="wrap">
+  <h2 class="rv">Layanan dan harga</h2>
+  <p class="sub rv">Pilih kategori servis yang Anda butuhkan.</p>
+  <div id="layanan" data-dyn></div>
+  <div class="note rv">Harga di atas adalah patokan dan bisa berubah sesuai kondisi sepeda. Kami kabari dulu sebelum pekerjaan dimulai.</div>
+</div></section>
+
+<section id="galeri-s"><div class="wrap">
+  <h2 class="rv">Galeri bengkel</h2>
+  <p class="sub rv">Dokumentasi bengkel dan hasil servis sepeda pelanggan.</p>
+  <div class="gal" id="galeri" data-dyn></div>
+</div></section>
+
+<section id="booking" style="padding-top:0"><div class="wrap">
+  <h2 class="rv">Booking servis</h2>
+  <p class="sub rv">Isi formulir, lalu pesan terisi otomatis di WhatsApp. Tinggal tekan kirim.</p>
+  <form class="bk rv" id="fBook" novalidate>
+    <div class="fld"><label for="bNama">Nama</label><input id="bNama" maxlength="60" autocomplete="name"></div>
+    <div class="fld"><label for="bWa">Nomor WhatsApp</label><input id="bWa" inputmode="tel" placeholder="08123456789" autocomplete="tel"></div>
+    <div class="fld"><label for="bJenis">Jenis sepeda</label><input id="bJenis" list="jenis" maxlength="40" placeholder="Contoh: sepeda gunung"><datalist id="jenis"><option value="Sepeda gunung"><option value="Sepeda lipat"><option value="Sepeda balap"><option value="Sepeda BMX"><option value="Sepeda biasa"><option value="Sepeda listrik"></datalist></div>
+    <div class="fld"><label for="bTgl">Tanggal servis</label><input id="bTgl" type="date"></div>
+    <div class="fld full"><label for="bKel">Keluhan sepeda</label><textarea id="bKel" rows="3" maxlength="400"></textarea></div>
+    <div class="full"><div class="err" id="bErr" role="alert"></div><button class="btn" type="submit">Kirim booking lewat WhatsApp</button> <a id="bGo" hidden target="_blank" rel="noopener" class="maplink">Kalau WhatsApp belum terbuka, tekan di sini.</a></div>
+  </form>
+</div></section>
+
+<section id="ulasan" style="padding-top:0"><div class="wrap">
+  <h2 class="rv">Kata pelanggan</h2>
+  <p class="sub rv">Ulasan dari pelanggan bengkel.</p>
+  <div class="tes" id="testi" data-dyn></div>
+</div></section>
+
+<section id="lokasi" style="padding-top:0"><div class="wrap">
+  <h2 class="rv">Lokasi dan jam buka</h2><p class="sub"></p>
+  <div class="info">
+    <div class="rv"><h3>Jam buka</h3><p id="jam"></p></div>
+    <div class="rv"><h3>Lokasi</h3><p><a id="alamat" class="maplink" href="#" target="_blank" rel="noopener"></a></p><a class="btn alt" id="peta" href="#" target="_blank" rel="noopener">Buka di Google Maps</a></div>
+    <div class="rv"><h3>Tanya lewat WhatsApp</h3><p>Kirim foto sepeda dan keluhannya, kami balas dengan perkiraan biaya.</p><a class="btn alt" id="wa2" href="#" target="_blank" rel="noopener">Buka WhatsApp</a></div>
+  </div>
+</div></section>
+<a class="fab" id="wa3" href="#" target="_blank" rel="noopener">Chat WA</a>
+</div>
+
+
+
+<footer><div class="wrap"><span id="hak"></span></div></footer>
+
+
+</div>
+<script type="application/json" id="data">{"nama":"Bengkel Sepeda Kita","wa":"6289676671631","jam":"Senin sampai Sabtu, 06.00 sampai 17.00. Minggu 11.00 sampai 17.00","alamat":"Jl. Beo Raya No.2, Kuta Baru, Pasar Kemis, Kabupaten Tangerang, Banten 15560","layanan":[["Tambal ban","Ban dalam bocor, selesai sambil menunggu","Rp10.000"],["Ganti ban dalam","tergantung ukuran apa","Rp30.000"],["Setel rem dan girboks","Rem pakem, perpindahan gigi halus","Rp35.000"],["Ganti rantai","rantai baru kualitas bagus","Rp50.000"],["Servis ringan","Bersih, pelumasan, cek baut dan angin","Rp10.000"],["cat sepedah","cat baru biar bagusss","250,000"],["ganti bearing","ganti bearing yang sudah rusak","30,000"]],"judul":"Sepeda macet?, sudah pada rusak Dateng ke bengkel kita","tagline":"melayani jenis apapun sepedah , servis cepat ,harga murahh🎉🎉","maps":"https://maps.app.goo.gl/8SEfWiVE9yT6hNqW7"}</script>
+<script id="main-js">
+document.documentElement.classList.add("js");
+var CFG={nama:"Bengkel Sepeda Kita",wa:"6281234567890",jam:"",alamat:"",maps:"",judul:"Sepeda macet? Pulang sudah jalan lagi.",tagline:"Servis cepat, harga jelas dari awal, dan suku cadang tersedia di tempat.",layanan:[],galeri:[],testi:[]};
+try{var D=JSON.parse(document.getElementById("data").textContent);for(var k in D)CFG[k]=D[k]}catch(e){}
+if(CFG.kodeH)delete CFG.kode;
+["layanan","galeri","testi"].forEach(function(k){if(!Array.isArray(CFG[k]))CFG[k]=[]});
+var $=function(i){return document.getElementById(i)};
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+var rp=function(n){return "Rp"+new Intl.NumberFormat("id-ID").format(n)};
+function fmt(s){s=String(s||"").trim();var d=s.replace(/\D/g,"");return d&&/^(rp)?[\s\d.,]+$/i.test(s)?rp(+d):s}
+function kat(l){if(l[3])return l[3];var n=l[0].toLowerCase();return /ban|roda|velg|jari/.test(n)?"Ban dan roda":/rem|girboks|gigi|rantai|bearing|crank|pedal/.test(n)?"Rem dan penggerak":/cat|poles|cuci/.test(n)?"Perawatan dan cat":/servis|setel|lumas/.test(n)?"Servis rutin":"Layanan lain"}
+function ico(n){n=n.toLowerCase();return /ban|roda/.test(n)?"🛞":/rantai/.test(n)?"⛓️":/rem/.test(n)?"🛑":/cat|poles/.test(n)?"🎨":/bearing/.test(n)?"⚙️":/servis|setel/.test(n)?"🔧":"🔩"}
+var okImg=function(u){return /^\/_blob\/[0-9a-f]+$/.test(u)};
+
+function reveal(){var els=document.querySelectorAll(".rv:not(.in)");
+  if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion:reduce)").matches){els.forEach(function(e){e.classList.add("in")});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)})}
+
+function tampil(){
+  $("judul").textContent=CFG.judul;$("tagline").textContent=CFG.tagline;
+  ["namaBengkel","logoNama","hak"].forEach(function(i){$(i).textContent=CFG.nama});
+  document.title=CFG.nama;$("jam").textContent=CFG.jam;$("alamat").textContent=CFG.alamat;
+  var link="https://wa.me/"+CFG.wa+"?text="+encodeURIComponent("Halo, saya mau tanya servis sepeda.");
+  ["wa1","wa2","wa3"].forEach(function(i){$(i).href=link});
+  var peta=(CFG.maps||"").indexOf("https://")===0?CFG.maps:"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(CFG.alamat);
+  $("alamat").href=peta;$("peta").href=peta;
+  var g={},o=[];CFG.layanan.forEach(function(l){var c=kat(l);if(!g[c]){g[c]=[];o.push(c)}g[c].push(l)});
+  $("layanan").innerHTML=o.length?o.map(function(c){return '<h3 class="kat rv">'+esc(c)+'</h3><div class="cards">'+g[c].map(function(l){return '<div class="card rv"><span class="ico" aria-hidden="true">'+ico(l[0])+'</span><div><b>'+esc(l[0])+'</b><small>'+esc(l[1]||"")+'</small></div><span class="pr">'+esc(fmt(l[2]))+'</span></div>'}).join("")+'</div>'}).join(""):'<p class="kosong">Daftar layanan belum diisi.</p>';
+  var G=CFG.galeri.filter(function(x){return okImg(x.u)});
+  $("galeri").innerHTML=G.length?G.map(function(x){return '<figure class="rv"><img loading="lazy" src="'+x.u+'" alt="'+esc(x.c||"Hasil servis")+'">'+(x.c?'<figcaption>'+esc(x.c)+'</figcaption>':'')+'</figure>'}).join(""):'<div class="kosong">Foto bengkel dan hasil servis akan tampil di sini.</div>';
+  $("testi").innerHTML=CFG.testi.length?CFG.testi.map(function(t){var b=Math.max(1,Math.min(5,+t.b||5));return '<blockquote class="rv"><div class="st" aria-label="'+b+' dari 5 bintang">'+"★".repeat(b)+"☆".repeat(5-b)+'</div><p>'+esc(t.t)+'</p><cite>'+esc(t.n)+'</cite></blockquote>'}).join(""):'<div class="kosong">Belum ada ulasan. Setelah servis, minta pelanggan menulis kesannya lewat WhatsApp.</div>';
+  reveal();
+}
+
+/* booking */
+var today=new Date();today.setMinutes(today.getMinutes()-today.getTimezoneOffset());
+$("bTgl").min=today.toISOString().slice(0,10);
+$("fBook").addEventListener("submit",function(e){
+  e.preventDefault();var er=$("bErr");
+  var n=$("bNama").value.trim(),w=$("bWa").value.replace(/\D/g,""),j=$("bJenis").value.trim(),k=$("bKel").value.trim(),t=$("bTgl").value;
+  if(n.length<2)return er.textContent="Isi nama Anda.";
+  if(w.length<9||w.length>15)return er.textContent="Nomor WhatsApp harus 9 sampai 15 angka.";
+  if(!j)return er.textContent="Isi jenis sepeda.";
+  if(k.length<3)return er.textContent="Tulis keluhan sepedanya.";
+  if(!t||t<$("bTgl").min)return er.textContent="Pilih tanggal servis, mulai hari ini.";
+  er.textContent="";
+  var tgl=new Date(t+"T00:00:00").toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  var pesan="Halo "+CFG.nama+", saya mau booking servis.\n\nNama: "+n+"\nNo. WhatsApp: "+w+"\nJenis sepeda: "+j+"\nKeluhan: "+k+"\nTanggal servis: "+tgl;
+  var a=$("bGo");a.href="https://wa.me/"+CFG.wa+"?text="+encodeURIComponent(pesan);a.hidden=false;a.click();
+});
+
+tampil();
+</script>
+</body>
+</html>
